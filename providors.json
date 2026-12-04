@@ -185,9 +185,9 @@
   },
   {
     "id": "110",
-    "title": "JIOLIVE IND",
-    "image": "https://lens-storage.storage.googleapis.com/png/bb364a303da24e5db23f01bac26949cf",
-    "catLink": "https://raw.githubusercontent.com/alex8875/jc_live/refs/heads/main/jevents_live.m3u",
+    "title": "PANCHAYAT",
+    "image": "https://m.media-amazon.com/images/M/MV5BZGMyYTNjMjUtM2IwMi00NGU0LWI3M2QtNTEzMWJmMTJmNTg4XkEyXkFqcGc@._V1_.jpg",
+    "catLink": "https://gist.githubusercontent.com/ArcReactorCode/c895bf88d89d72865b19e79da091ca77/raw/Panchayat_5.m3u",
     "catLinkHeaders": null,
     "geo": "ALL"
   },
